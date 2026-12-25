@@ -16,7 +16,7 @@ public class Notification {
     public String recipient;
     public String message;
 
-    void send(){
+    public void send(){
         System.out.println("Notify...");
     }
 

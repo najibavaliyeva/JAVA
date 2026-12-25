@@ -3,7 +3,7 @@ public class EmailNotification extends Notification {
         super(recipient, message);
     }
 
-    void send() {
+    public void send() {
         System.out.println("Email send = " + recipient+" " + message);
     }
 

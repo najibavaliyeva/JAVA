@@ -11,7 +11,7 @@ public class SmsNotification extends Notification {
                 '}';
     }
 
-    void send() {
+    public void send() {
         System.out.println("Sms send = " + recipient +" " + message);
     }
 
